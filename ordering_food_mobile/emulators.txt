@@ -1,0 +1,13 @@
+﻿2 available emulators:
+
+Id                    ÔÇó Name                  ÔÇó Manufacturer ÔÇó Platform
+
+Medium_Phone_API_36.0 ÔÇó Medium Phone API 36.0 ÔÇó Generic      ÔÇó android
+Pixel_9_Pro           ÔÇó Pixel 9 Pro           ÔÇó Google       ÔÇó android
+
+To run an emulator, run 'flutter emulators --launch <emulator id>'.
+To create a new emulator, run 'flutter emulators --create [--name xyz]'.
+
+You can find more information on managing emulators at the links below:
+  https://developer.android.com/studio/run/managing-avds
+  https://developer.android.com/studio/command-line/avdmanager
